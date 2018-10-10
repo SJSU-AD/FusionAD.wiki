@@ -1,0 +1,1 @@
+All queries default to [ROS CppStyleGuide](http://wiki.ros.org/CppStyleGuide)
