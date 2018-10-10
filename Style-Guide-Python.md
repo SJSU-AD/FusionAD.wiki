@@ -1,7 +1,6 @@
 # FusionAD Python Style Guide
 **NOTE:** If not explicitly stated in this guide, defer to PEP 8 standard
 
-
 ## Naming
 - Modules - Snake Case
   - *example:* some_random_module
