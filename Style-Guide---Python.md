@@ -24,3 +24,5 @@
 ## Important Notes
 - Use ```#!/usr/bin/env python``` for shebang lines when applicable
 - Use ```from __future__ import division``` in accordance with PEP 238
+
+All other queries default to the [ROS PyStyleGuide](http://wiki.ros.org/PyStyleGuide)
