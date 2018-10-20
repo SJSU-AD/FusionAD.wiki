@@ -16,3 +16,9 @@
 - [ ] Lidar (VLP-16)
 - [ ] Camera (ELP-USB500W02M)
 - [ ] Rear wheel encoders
+
+## Power
+- [ ] Plug in Arduino(s) into laptop
+- [ ] Plug in IMU into laptop
+- [ ] Plug in GPS into laptop
+  - [ ] Turn on power bar to turn on GPS and Lidar
