@@ -17,8 +17,8 @@
 - [ ] Camera (ELP-USB500W02M)
 - [ ] Rear wheel encoders
 
-## Power
+## Power (in order from top to bottom)
 - [ ] Plug in Arduino(s) into laptop
-- [ ] Plug in IMU into laptop
 - [ ] Plug in GPS into laptop
   - [ ] Turn on power bar to turn on GPS and Lidar
+- [ ] Plug in IMU into laptop
