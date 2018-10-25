@@ -9,16 +9,13 @@ Raspberry Pi-Right = `10.1.1.82`
 # How to Setup Ethernet Connections With ROS
 Procedures regarding network setup with distributed nodes through ROS. In FusionAD, multiple Jetson TX2 and Raspberry Pi B+ devices require this setup process.
 
-Make sure Ethernet cables are plugged in before setting up connections.
+**NOTE:** Make sure Ethernet cables are plugged in before setting up connections.  
+**NOTE:** If unexpected behavior occurs after making any changes, reset devices.  
 
 ## Set Static IP Address
 To use the GUI, enter `nm-connection-editor` on terminal, click on the relevant "Wired Connection" Ethernet option, and enter the settings with the "edit" button.
 
-### Ubuntu 16.06 (Master Compute and TX2)
 https://www.slothparadise.com/how-to-set-static-ip-on-ubuntu/
-
-### Lubuntu (Raspberry Pi)
-
 
 ## Set Address Pointer in ROS
 Add the following lines to the `~/.bashrc` file:  
