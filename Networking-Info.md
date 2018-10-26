@@ -14,8 +14,26 @@ Procedures regarding network setup with distributed nodes through ROS. In Fusion
 
 ## Set Static IP Address
 To use the GUI, enter `nm-connection-editor` on terminal, click on the relevant "Wired Connection" Ethernet option, and enter the settings with the "edit" button.
+- Clicking on the "Edit Connections" button from the networking connections drop-down menu (top left corner on Ubuntu 16.04) will take you to the same screen
 
+### Comprehensive instructions found here
 https://www.slothparadise.com/how-to-set-static-ip-on-ubuntu/
+
+### Summary
+Edit the relevant networking file with `sudo vi /etc/network/interfaces` and add the following:  
+```bash
+# interfaces(5) file used by ifup(8) and ifdown(8)
+ auto lo
+ iface lo inet loopback
+
+ auto eth0
+ iface eth0 inet static
+ 	address 10.1.1.50
+ 	netmask 255.255.255.0
+	network 10.0.0.0
+	gateway 10.0.0.1
+```
+Some of this may already be present in the file. If so, do not write it again. Replace the IP address on the 'address' line with the appropriate IP address as shown above at [IP Addresses](#ip-addresses).
 
 ## Set Address Pointer in ROS
 Add the following lines to the `~/.bashrc` file:  
@@ -23,7 +41,7 @@ Add the following lines to the `~/.bashrc` file:
 export ROS_IP=10.1.1.50
 export ROS_MASTER_URI=http://10.1.1.50:11311
 ```
-Where ROS_IP is set to the IP address of the current device, and ROS_MASTER_URI is set to the IP address of the selected ROS Master device.
+Where ROS_IP is set to the IP address of the current device, and ROS_MASTER_URI is set to the IP address of the selected ROS Master device (your laptop or master compute).
 
 # How to Change Hostname
 How to change a device's name, as seen on a network. This is useful when there are multiple devices of the same type on the same network
