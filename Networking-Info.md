@@ -10,6 +10,7 @@ Raspberry Pi-Right = `10.1.1.82`
 Procedures regarding network setup with distributed nodes through ROS. In FusionAD, multiple Jetson TX2 and Raspberry Pi B+ devices require this setup process.
 
 **NOTE:** Make sure Ethernet cables are plugged in before setting up connections.  
+**NOTE:** Make sure to turn off wifi and any other connections before attempting to connect through Ethernet.  
 **NOTE:** If unexpected behavior occurs after making any changes, reset devices.  
 
 ## Set Static IP Address
@@ -34,6 +35,10 @@ Edit the relevant networking file with `sudo vi /etc/network/interfaces` and add
 	gateway 10.0.0.1
 ```
 Some of this may already be present in the file. If so, do not write it again. Replace the IP address on the 'address' line with the appropriate IP address as shown above at [IP Addresses](#ip-addresses).
+
+### Some Other Useful Resources
+https://www.swiftstack.com/docs/install/configure_networking.html  
+https://linux.m2osw.com/setup-static-network-jetson-tx2  
 
 ## Set Address Pointer in ROS
 Add the following lines to the `~/.bashrc` file:  
