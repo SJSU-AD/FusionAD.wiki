@@ -34,7 +34,9 @@ Edit the relevant networking file with `sudo vi /etc/network/interfaces` and add
 	network 10.0.0.0
 	gateway 10.0.0.1
 ```
-Some of this may already be present in the file. If so, do not write it again. Replace the IP address on the 'address' line with the appropriate IP address as shown above at [IP Addresses](#ip-addresses).
+Some of this may already be present in the file. If so, do not write it again. Replace the IP address on the 'address' line with the appropriate IP address as shown above at [IP Addresses](#ip-addresses).  
+
+**NOTE:** Comment out everything except for the first two lines in the code above when not utilizing static IP on LAN through Ethernet. `Roscore` will not run properly otherwise once your device is disconnected from the custom configured network.
 
 ### Some Other Useful Resources
 https://www.swiftstack.com/docs/install/configure_networking.html  
