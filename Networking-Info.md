@@ -1,3 +1,5 @@
+**TODO:** Make shell scripts for different ROS Master and/or networking configurations  
+
 # IP Addresses
 Master = `10.1.1.50`  
 TX2-Front = `10.1.1.60`  
