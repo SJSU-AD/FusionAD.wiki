@@ -1,1 +1,8 @@
-Welcome to the FusionAD wiki!
+Welcome to the FusionAD wiki! Feel free to submit issues for questions regarding the documentation provided here, or if you would like help getting started.
+
+Information regarding the FusionAD open-source autonomous driving stack regarding the following topics can be found here:  
+- [How to contribute](https://github.com/SJSU-AD/FusionAD/wiki/Contributing)
+- [How to set up and debug Ethernet connections](https://github.com/SJSU-AD/FusionAD/wiki/Networking-Info) 
+- [How to start online tests for our red car test platform](https://github.com/SJSU-AD/FusionAD/wiki/Red-Car-Order-of-Operations)
+- Our standards for [C++](https://github.com/SJSU-AD/FusionAD/wiki/Style-Guide-CPP) and [Python](https://github.com/SJSU-AD/FusionAD/wiki/Style-Guide-Python)
+- [Reccomended testing procedures](https://github.com/SJSU-AD/FusionAD/wiki/Testing-Procedures)
