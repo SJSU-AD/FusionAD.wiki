@@ -18,7 +18,7 @@ Details of how to help contribute to affordable autonomous driving.
   - **NOTE:** Always be sure to branch from the latest version of develop (from the original repo) at the time to reduce chances of merge conflicts. 
 
 ## After Your Work Is Done
-- When you are finished working on the chosen issue, submit a pull request from your forked branch into the [original](https://github.com/SJSU-AD/FusionAD) repo
+- When you are finished working on the chosen issue, submit a pull request from your forked branch into the [original](https://github.com/SJSU-AD/FusionAD) repo's "for_testing" branch, where you code will be tested on the car.
   - Assign relevant reviewers for your pull request
   - The "Assignee" will be the person who merges the pull request. This will usually be yourself
   - Write "Closes #xx" (where "xx" is the issue number you were working on) in your pull request message so the issue will you were working on be automatically closed after the pull request is merged
