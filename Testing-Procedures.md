@@ -1,6 +1,6 @@
 # Pre-Test setup
 ## Red Car
-- Validate [this checklist](https://github.com/SJSU-AD/FusionAD/wiki/Red-Car-Order-of-Operations) has been completed
+- Validate whether [this checklist](https://github.com/SJSU-AD/FusionAD/wiki/Red-Car-Order-of-Operations) has been completed
 
 ## Black Car
 No standard procedure available yet
