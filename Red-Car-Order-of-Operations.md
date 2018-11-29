@@ -15,10 +15,14 @@
 - [ ] GPS (Swiftnav Piksi Multi)
 - [ ] Lidar (VLP-16)
 - [ ] Camera (ELP-USB500W02M)
-- [ ] Rear wheel encoders
+- [ ] Rear wheel encoders (Signswise Quadrature Encoder 600 Pulses/Rev)
+- [ ] USB Hub
 
 ## Power (in order)
 1. Plug in Arduino(s) into laptop
 2. Plug in GPS into laptop
     - Turn on power bar to turn on GPS and Lidar
 3. Plug in IMU into laptop
+4. Plug in USB Hub
+5. Plug in Right Arduino
+6. Plug in Left Arduino
