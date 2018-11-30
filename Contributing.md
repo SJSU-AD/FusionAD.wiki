@@ -1,6 +1,9 @@
 # How to contribute to FusionAD
 Details of how to help contribute to affordable autonomous driving.
 
+## General Reminders
+**Please** keep your issues and pull requests small and manageable so they are easy to track and reduce chances of merge conflicts that are difficult to resolve.  
+
 ## Initial Setup
 - Fork the project and clone your fork
   - This may already be done if you have previously worked on an issue
