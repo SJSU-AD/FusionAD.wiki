@@ -19,10 +19,10 @@
 - [ ] USB Hub
 
 ## Power (in order)
-1. Plug in Arduino(s) into laptop
+1. Plug in Arduino(s) (steering/propulsion) into laptop
 2. Plug in GPS into laptop
     - Turn on power bar to turn on GPS and Lidar
 3. Plug in IMU into laptop
 4. Plug in USB Hub
-5. Plug in Right Arduino
-6. Plug in Left Arduino
+5. Plug in Right Arduino (Encoder)
+6. Plug in Left Arduino (Encoder)
