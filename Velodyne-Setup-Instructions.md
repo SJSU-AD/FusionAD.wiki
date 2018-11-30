@@ -1,9 +1,33 @@
 ## Useful Links
-https://github.com/KumarRobotics/velodyne_puck
-http://wiki.ros.org/velodyne/Tutorials/Getting%20Started%20with%20the%20Velodyne%20VLP16
+[Kumar Robotics Driver](https://github.com/KumarRobotics/velodyne_puck)  
+[Velodyne ROS Tutorials](http://wiki.ros.org/velodyne/Tutorials/Getting%20Started%20with%20the%20Velodyne%20VLP16)  
 
 ## Steps
-- Setup static IP
-- Run catkin_make command from Kumar
-- run localization launch file
-- change topic name to /velodyne?
+- Plug in the Ethernet cable from the Lidar to your laptop  
+- Configure network ([reference](https://velodynelidar.com/docs/manuals/63-9266%20REV%20A%20WEBSERVER%20USER%20GUIDE,HDL-32E%20&%20VLP-16.pdf)) 
+  - Open "Edit Connections" under **WiFi networks** (top left corner of your screen)
+  - Edit the Ethernet connection relevant to the Lidar, select "IPv4 Settings", and change the method to "Manual"  
+  - Set your static IP to 192.168.1.77 ("77" can be anything except 0, 255, or 201)  
+  - Set subnet mask to 255.255.255.0  
+  - Set gateway to 0.0.0.0  
+  - Save the settings  
+- Run catkin_make command from Kumar at the root of FusionAD and source your new environment:  
+```bash
+catkin_make --pkg velodyne_puck_driver velodyne_puck_decoder --cmake-args -DCMAKE_BUILD_TYPE=Release
+source /devel/setup.bash
+```
+- A computer restart may be required at this point if steps below do not work.
+
+## View in Rviz
+- Launch the decoder with the following command or some launch file that will launch the decoder:  
+```bash
+roslaunch velodyne_puck_decoder velodyne_puck_decoder_nodelet.launch
+``` 
+- Change Fixed Frame in Rviz from map to /velodyne (top left corner) to view point cloud  
+
+## Segmentation
+Run localization launch file:  
+```bash
+roslaunch localization localization.launch
+```
+
