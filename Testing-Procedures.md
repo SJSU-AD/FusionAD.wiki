@@ -7,7 +7,7 @@ No standard procedure available yet
 
 # Path Following
 ## Setup
-- Set up GPS (can be done in parallel with following setup instructions until launch files are launched)
+- [Set up GPS](https://github.com/SJSU-AD/FusionAD/wiki/GPS-Setup-Swiftnav-Piksi-Multi) (can be done in parallel with following setup instructions until launch files are launched)
 - Retrieve a manually chosen path from [the GPS Visualizer website](http://www.gpsvisualizer.com/draw/) as a ".txt" file
 - Follow the instructions found in the [Geodesy README](https://github.com/SJSU-AD/FusionAD/tree/develop/src/modules/geodesy#usage---onlinerosbag-validation) to specify the correct GPS path file in the [launch file](https://github.com/SJSU-AD/FusionAD/blob/develop/src/modules/geodesy/launch/geodesy.launch)
 - Specify desired control gain in the [control.launch](https://github.com/SJSU-AD/FusionAD/blob/develop/src/modules/control/launch/control.launch) launch file 
