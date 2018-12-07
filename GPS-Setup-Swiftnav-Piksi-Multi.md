@@ -1,7 +1,7 @@
 # About
 This guide details hardware and software setup instructions for the [Swiftnav Piksi Multi GNSS Module](https://www.swiftnav.com/piksi-multi)
 
-# Base Station
+# Base Station GPS
 ## Prerequisite
 Make sure you install the Swiftnav console software on base station laptop.
 
@@ -9,7 +9,7 @@ Make sure you install the Swiftnav console software on base station laptop.
 - Set up the antenna tripod and connect the antenna cable to the GPS
 - Plug in the base station to the base station laptop, and the 12V power to the base station (There should be a small pigtail with the plug attached to one of the 12V batteries in the blue cart)
 - Run the console software  
-  - It should have a small prompt for which USB port to run off the GPS (usually theres just one option), baud rate, and flow control  
+  - It should have a small prompt for which USB port to connect to the GPS (usually there's just one option), baud rate, and flow control  
 - Set the USB port, baud rate set to 115200, flow control = None, and click OK  
 - The main screen will pop up, and start showing the satellite signals
 - Wait for around 2 minutes for the base station and hotspot to gather enough satellite data
@@ -22,7 +22,7 @@ Make sure you install the Swiftnav console software on base station laptop.
 - Once all those checks out, you can close the console, and unplug your laptop
 - Leave the base station running  as is, don't touch the tripod antenna.
 
-# Ego Station
-- Make sure the GPS is plugged in  
-- Check with `sudo chmod 666 /dev/USB0` to validate the GPS is running sans-ROS  
-- Launch the master startup launch file (`roslaunch control master_control.launch`) [when ready](https://github.com/SJSU-AD/FusionAD/wiki/Testing-Procedures). This launch file will launch the required drivers to run Swift communications
+# Ego GPS
+- Make sure the GPS is plugged in through the Serial-USB cable  
+- Check with `sudo chmod 666 /dev/USB0` to validate that the USB port is opened and has admin right  
+- Launch the master startup launch file (`roslaunch control master_control.launch`) [when ready](https://github.com/SJSU-AD/FusionAD/wiki/Testing-Procedures). This launch file will launch the required drivers to run the SwiftNav GPS.  
