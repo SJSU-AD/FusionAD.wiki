@@ -24,5 +24,5 @@ Make sure you install the Swiftnav console software on base station laptop.
 
 # Ego GPS
 - Make sure the GPS is plugged in through the Serial-USB cable  
-- Check with `sudo chmod 666 /dev/USB0` to validate that the USB port is opened and has admin right  
+- Check with `sudo chmod 666 /dev/USB0` to validate that the USB port is opened and has admin privileges  
 - Launch the master startup launch file (`roslaunch control master_control.launch`) [when ready](https://github.com/SJSU-AD/FusionAD/wiki/Testing-Procedures). This launch file will launch the required drivers to run the SwiftNav GPS.  
