@@ -14,7 +14,7 @@
 - Run catkin_make command from Kumar at the root of FusionAD and source your new environment:  
 ```bash
 catkin_make --pkg velodyne_puck_driver velodyne_puck_decoder --cmake-args -DCMAKE_BUILD_TYPE=Release
-source /devel/setup.bash
+source devel/setup.bash
 ```
 - A computer restart may be required at this point if steps below do not work.
 
