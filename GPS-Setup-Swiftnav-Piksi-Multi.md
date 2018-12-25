@@ -3,7 +3,7 @@ This guide details hardware and software setup instructions for the [Swiftnav Pi
 
 # Base Station GPS
 ## Prerequisite
-Make sure you install the Swiftnav console software on base station laptop. The software corresponding to your laptop's operating system can be found [here](https://www.swiftnav.com/resource-library?product=Swift%20Console&category=installer&release=latest&filters=no&title=Swift%20Console).
+Make sure you install the Swiftnav console software on base station laptop. The software corresponding to your laptop's operating system can be found [here](https://www.swiftnav.com/resource-library?product=Swift%20Console&category=installer&release=latest&filters=no&title=Swift%20Console). Wiring diagrams as well as in depth instructions regarding GPS antenna and base station setup can be found [here](https://support.swiftnav.com/customer/en/portal/articles/2771177).
 
 
 ## Steps
