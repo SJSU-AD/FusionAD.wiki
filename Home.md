@@ -5,4 +5,4 @@ Information regarding the FusionAD open-source autonomous driving stack regardin
 - [How to set up and debug Ethernet connections](https://github.com/SJSU-AD/FusionAD/wiki/Networking-Info) 
 - [How to start online tests for our red car test platform](https://github.com/SJSU-AD/FusionAD/wiki/Red-Car-Order-of-Operations)
 - Our standards for [C++](https://github.com/SJSU-AD/FusionAD/wiki/Style-Guide-CPP) and [Python](https://github.com/SJSU-AD/FusionAD/wiki/Style-Guide-Python)
-- [Reccomended testing procedures](https://github.com/SJSU-AD/FusionAD/wiki/Testing-Procedures)
+- [Recommended testing procedures](https://github.com/SJSU-AD/FusionAD/wiki/Testing-Procedures)
