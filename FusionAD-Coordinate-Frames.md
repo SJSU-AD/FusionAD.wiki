@@ -1,6 +1,6 @@
 # FusionAD Frames
 ## GPS and Lidar Frame
-The `control` module utilizes a front-axle tracking control law used in Stanford University's 2007 entry to the DARPA Grand Challenge, [Stanley](https://github.com/SJSU-AD/FusionAD/files/2717576/hoffmann_stanley_control07.pdf). Therefore, it is necessary for the localization and master_transforms modules to transform from the each sensor's own coordinate frame to the front-axle frame defined as `odom`. 
+The `control` module utilizes a front-axle tracking control law used in Stanford University's 2007 entry to the DARPA Grand Challenge: [Stanley](https://github.com/SJSU-AD/FusionAD/files/2717576/hoffmann_stanley_control07.pdf). Therefore, it is necessary for the localization and master_transforms modules to transform from each sensor's own coordinate frame to the front-axle frame defined as `odom`. 
 
 The GPS frame from the `geodesy` module is declared as `gps` and the Lidar frame from the `loam_velodyne` utility is show declared as `/camera_init`. The homogeneous transforms are applied using the [tf](http://wiki.ros.org/tf) library. 
 
