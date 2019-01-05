@@ -23,7 +23,7 @@ Make sure you install the Swiftnav console software on base station laptop. The 
 - Once all those checks out, you can close the console, and unplug your laptop
 - Leave the base station running as is, don't touch the tripod antenna.
 
-# Ego GPS
+# ROVER GPS
 ## Steps
 - Connect to the Rover GPS through the ETHERNET cable  
 - Configure your network setting  
@@ -52,18 +52,18 @@ Make sure you install the Swiftnav console software on base station laptop. The 
 - Run ```roslaunch piksi_multi_rtk_ros piksi_multi_rover.launch``` to launch the ROVER ROS software  
   
 ## Check if ROVER GPS is working through Ethernet  
-    1. Look for any error on the Terminal window which the Roslaunch command was ran.  
-    2. Open another Terminal pane or window and run ```rostopic echo /piksi/navsatfix_best_fix```  
-        - This command should display the ROS message output of the GPS in LAT/LONG/ALT. If you don't see anything being published, that means communication was not established.  
-    3. SwiftNav Piksi Console:  
-        - You can also connect to the GPS through Swiftnav's Piksi Console, run the piksi console and select "TCP/IP" as your mean of communication.  
-        - IP ADDRESS: ```192.168.0.222``` (Default Setting)  
-        - IP Port: ```55555``` (Default Setting)  
-        ![](https://i.imgur.com/WqRtJRJ.png)  
+1. Look for any error on the Terminal window which the Roslaunch command was ran.  
+2. Open another Terminal pane or window and run ```rostopic echo /piksi/navsatfix_best_fix```  
+    - This command should display the ROS message output of the GPS in LAT/LONG/ALT. If you don't see anything being published, that means communication was not established or there is an error.  
+## OPTIONAL: Connect to ROVER GPS Through SwiftNav Piksi Console 
+- _**Make sure you are not connected to the ROVER through ROS' Driver first!**_
+- You can also connect to the GPS through Swiftnav's Piksi Console, run the piksi console and select "TCP/IP" as your mean of communication.  
+    - IP ADDRESS: ```192.168.0.222``` (Default Setting)  
+    - IP Port: ```55555``` (Default Setting)  
+    ![](https://i.imgur.com/WqRtJRJ.png)  
 
-## Appendix: **GPS Ethernet Spec**  
-
-    - The Rover GPS is set to its default ethernet setting:
+## Appendix: **ROVER GPS Ethernet Spec**  
+- The Rover GPS is set to its default ethernet setting:
         - Address: ```192.168.0.222```
         - Netmask: ```255.255.255.0```  
         - Gateway: ```192.168.0.1```
