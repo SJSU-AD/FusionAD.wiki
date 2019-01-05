@@ -21,9 +21,31 @@ Make sure you install the Swiftnav console software on base station laptop. The 
 - Check the command log at the bottom of the windows, make sure no error to saving to device
 
 - Once all those checks out, you can close the console, and unplug your laptop
-- Leave the base station running  as is, don't touch the tripod antenna.
+- Leave the base station running as is, don't touch the tripod antenna.
 
 # Ego GPS
-- Make sure the GPS is plugged in through the Serial-USB cable  
-- Check with `sudo chmod 666 /dev/USB0` to validate that the USB port is opened and has admin privileges  
-- Launch the master startup launch file (`roslaunch control master_control.launch`) [when ready](https://github.com/SJSU-AD/FusionAD/wiki/Testing-Procedures). This launch file will launch the required drivers to run the SwiftNav GPS.  
+- Connect to the Rover GPS through the ETHERNET cable  
+- Configure your network setting  
+    - Go to your computer search bar by pressing the SUPER key, type in "Network Connections" and press ENTER key  
+    - You should see this window pop up:  
+        ![](https://images.techhive.com/images/article/2014/07/ubuntu-networkmanager-network-connections-100360177-large.png)  
+    - Click "Add" and Select "Ethernet" as your type  
+    - Change the Connection name to "SwiftNav" (Or to your preference)  
+    - Navigate to the "IPv4 Settings" tab  
+    - Change the Method to "Manual"
+    - Click the "Add" button under the "Address" section to add a new connection  
+    - Input the following information for each field:  
+        - Address: ```192.168.0.223```  
+        - Netmask: ```255.255.255.0```  
+        - Gateway: ```192.168.0.1```  
+        - Click "Save" after all the info are filled  
+        ![](https://i.imgur.com/QSeJYxM.png)
+- Checking Ethernet connection:
+    - Run ```ping 192.168.0.223```, you should be able to see the GPS responded to the ping. See image below:  
+    ![](https://i.imgur.com/jXmywfQ.png)
+- Source the FusionAD Workspace by performing ```source devel/setup.bash``` at the root directory of the workspace  
+- Run ```roslaunch piksi_multi_rtk_ros piksi_multi_rover.launch``` to launch the ROVER ROS software    
+- Check if ROVER GPS is working through Ethernet
+    1. Look for any error on the Terminal window which the Roslaunch command was ran.  
+    2. Open another Terminal pane or window and run ```rostopic echo /piksi/navsatfix_best_fix```
+        - This command should display the ROS message output of the GPS in LAT/LONG/ALT. If you don't see anything being published, that means communication was not established.  
