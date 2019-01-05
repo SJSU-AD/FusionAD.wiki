@@ -30,7 +30,7 @@ Make sure you install the Swiftnav console software on base station laptop. The 
     - Go to your computer search bar by pressing the SUPER key (Windows Key), type in "Network Connections" and press ENTER key  
     - You should see this window pop up:  
         ![](https://images.techhive.com/images/article/2014/07/ubuntu-networkmanager-network-connections-100360177-large.png)  
-    - Click "Add" and Select "Ethernet" as your type  
+    - Click "Add" and Select "Ethernet" as your type and press "Create"  
     - Change the Connection name to "SwiftNav" (Or to your preference)  
     - Navigate to the "IPv4 Settings" tab  
     - Change the Method to "Manual"
