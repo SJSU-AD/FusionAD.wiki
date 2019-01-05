@@ -52,9 +52,13 @@ Make sure you install the Swiftnav console software on base station laptop. The 
 - Run ```roslaunch piksi_multi_rtk_ros piksi_multi_rover.launch``` to launch the ROVER ROS software  
   
 ## Check if ROVER GPS is working through Ethernet  
-1. Look for any error on the Terminal window which the Roslaunch command was ran.  
-2. Open another Terminal pane or window and run ```rostopic echo /piksi/navsatfix_best_fix```  
-    - This command should display the ROS message output of the GPS in LAT/LONG/ALT. If you don't see anything being published, that means communication was not established or there is an error.  
+1. Look for any error on the Terminal window which the Roslaunch command was run.  
+2. Successful launch of the ROS driver should have shown the following message on your terminal window upon launch:  
+    ![](https://i.imgur.com/1vsl7hd.png)  
+3. Open another Terminal pane or window and run ```rostopic echo /piksi/navsatfix_best_fix```  
+    - This command should display the ROS message output of the GPS in LAT/LONG/ALT.  
+    **_If you don't see anything being published, that means communication was not established or there is an error._**  
+   
 ## OPTIONAL: Connect to ROVER GPS Through SwiftNav Piksi Console 
 - _**Make sure you are not connected to the ROVER through ROS' Driver first!**_
 - You can also connect to the GPS through Swiftnav's Piksi Console, run the piksi console and select "TCP/IP" as your mean of communication.  
