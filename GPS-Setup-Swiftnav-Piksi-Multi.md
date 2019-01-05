@@ -63,7 +63,7 @@ Make sure you install the Swiftnav console software on base station laptop. The 
     ![](https://i.imgur.com/WqRtJRJ.png)  
 
 ## Appendix: **ROVER GPS Ethernet Spec**  
-- The Rover GPS is set to its default ethernet setting:
-        - Address: ```192.168.0.222```
+- The Rover GPS is set to its default ethernet setting:   
+        - Address: ```192.168.0.222```  
         - Netmask: ```255.255.255.0```  
         - Gateway: ```192.168.0.1```
