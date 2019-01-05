@@ -27,7 +27,7 @@ Make sure you install the Swiftnav console software on base station laptop. The 
 ## Steps
 - Connect to the Rover GPS through the ETHERNET cable  
 - Configure your network setting  
-    - Go to your computer search bar by pressing the SUPER key, type in "Network Connections" and press ENTER key  
+    - Go to your computer search bar by pressing the SUPER key (Windows Key), type in "Network Connections" and press ENTER key  
     - You should see this window pop up:  
         ![](https://images.techhive.com/images/article/2014/07/ubuntu-networkmanager-network-connections-100360177-large.png)  
     - Click "Add" and Select "Ethernet" as your type  
