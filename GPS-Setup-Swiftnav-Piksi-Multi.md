@@ -41,8 +41,12 @@ Make sure you install the Swiftnav console software on base station laptop. The 
         - Click "Save" after all the info are filled  
         ![](https://i.imgur.com/QSeJYxM.png)
 - Checking Ethernet connection:
-    - Run ```ping 192.168.0.222``` (GPS' Address), you should be able to see the GPS responded to the ping. See image below:  
-    ![](https://i.imgur.com/jXmywfQ.png)
+    - Ping the GPS first:
+        - Run ```ping 192.168.0.222``` (GPS' Address), you should be able to see the GPS responded to the ping. See image below:  
+        ![](https://i.imgur.com/watdqlb.png)
+    - Ping your own address:
+        - Run ```ping 192.168.0.223``` (GPS' Address), you should be able to see your address responded to the ping. See image below:  
+        ![](https://i.imgur.com/jXmywfQ.png)
 - Source the FusionAD Workspace by performing ```source devel/setup.bash``` at the root directory of the workspace  
 - Run ```roslaunch piksi_multi_rtk_ros piksi_multi_rover.launch``` to launch the ROVER ROS software    
 - Check if ROVER GPS is working through Ethernet
