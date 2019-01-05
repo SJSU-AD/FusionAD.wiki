@@ -35,7 +35,7 @@ Make sure you install the Swiftnav console software on base station laptop. The 
     - Change the Method to "Manual"
     - Click the "Add" button under the "Address" section to add a new connection  
     - Input the following information for each field:  
-        - Address: ```192.168.0.222```  
+        - Address: ```192.168.0.223```  
         - Netmask: ```255.255.255.0```  
         - Gateway: ```192.168.0.1```  
         - Click "Save" after all the info are filled  
