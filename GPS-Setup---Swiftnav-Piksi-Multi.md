@@ -61,7 +61,13 @@ Make sure you install the Swiftnav console software on base station laptop. The 
     - IP ADDRESS: ```192.168.0.222``` (Default Setting)  
     - IP Port: ```55555``` (Default Setting)  
     ![](https://i.imgur.com/WqRtJRJ.png)  
-
+  
+## OPTIONAL: ENU Conversion Setup  
+1. Go to ```/ethz_piksi_ros/piksi_multi_rtk_ros/cfg/enu_origin_example.yaml``` and enter your LAT/LONG/ALT origin.  
+2. Go to ```/ethz_piksi_ros/piksi_multi_rtk_ros/launch/piksi_multi_rover.launch``` and set the argument ```load_enu_origin_from_file``` to be ```true```.
+    - See:  
+        ![](https://i.imgur.com/W2np2cY.png)
+  
 ## Appendix: **ROVER GPS Ethernet Spec**  
 - The Rover GPS is set to its default ethernet setting:   
         - Address: ```192.168.0.222```  
