@@ -25,6 +25,9 @@ Make sure you install the Swiftnav console software on base station laptop. The 
 
 # ROVER GPS
 ## Steps
+- Install the SBP drivers required for the ETHZ-Swiftnav ROS Driver:  
+    - Navigate to the directory ```FusionAD/src/utility/ethz_piksi_ros/piksi_multi_rtk_ros/```  
+    - Run the following command: ```source install/install_piksi_multi.sh```
 - Connect to the Rover GPS through the ETHERNET cable  
 - Configure your network setting  
     - Go to your computer search bar by pressing the SUPER key (Windows Key), type in "Network Connections" and press ENTER key  
