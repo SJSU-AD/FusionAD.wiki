@@ -1,12 +1,24 @@
 **TODO:** Make shell scripts for different ROS Master and/or networking configurations  
 
-# IP Addresses
+# IP Addresses (OLD)
 Master = `10.1.1.50`  
 TX2-Front = `10.1.1.60`  
 TX2-Side = `10.1.1.61`  
 Raspberry Pi-Front = `10.1.1.80`  
 Raspberry Pi-Left = `10.1.1.81`  
 Raspberry Pi-Right = `10.1.1.82`  
+VLP-16 = `192.168.1.201`  
+SwiftNav = `192.168.0.222`
+
+# IP Addresses (NEW)
+Master = `192.168.0.50`  
+TX2-Front = `192.168.0.60`  
+TX2-Side = `192.168.0.61`  
+Raspberry Pi-Front = `192.168.0.80`  
+Raspberry Pi-Left = `192.168.0.81`  
+Raspberry Pi-Right = `192.168.0.82`  
+VLP-16 = `192.168.0.201`  
+SwiftNav = `192.168.0.222`
 
 # How to Setup Ethernet Connections With ROS
 Procedures regarding network setup with distributed nodes through ROS. In FusionAD, multiple Jetson TX2 and Raspberry Pi B+ devices require this setup process.
