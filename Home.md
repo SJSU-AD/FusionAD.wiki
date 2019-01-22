@@ -8,3 +8,5 @@ Information regarding the FusionAD open-source autonomous driving stack regardin
 - Our standards for [C++](https://github.com/SJSU-AD/FusionAD/wiki/Style-Guide-CPP) and [Python](https://github.com/SJSU-AD/FusionAD/wiki/Style-Guide-Python)
 - [Recommended testing procedures](https://github.com/SJSU-AD/FusionAD/wiki/Testing-Procedures)
 - [FusionAD Coordinate Frames](https://github.com/SJSU-AD/FusionAD/wiki/FusionAD-Coordinate-Frames)
+
+- [Velodyne Setup Instructions](https://github.com/SJSU-AD/FusionAD/wiki/Velodyne-Setup-Instructions)
