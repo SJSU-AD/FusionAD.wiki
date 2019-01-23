@@ -10,3 +10,4 @@ Menu
   - [RedCar Order of Ops](https://github.com/SJSU-AD/FusionAD/wiki/Red-Car-Order-of-Operations)
   - [Test Procedures](https://github.com/SJSU-AD/FusionAD/wiki/Testing-Procedures)
   - [Velodyne Setup](https://github.com/SJSU-AD/FusionAD/wiki/Velodyne-Setup-Instructions)
+  - [GPS Setup](https://github.com/SJSU-AD/FusionAD/wiki/GPS-Setup_Swiftnav-Piksi-Multi)
