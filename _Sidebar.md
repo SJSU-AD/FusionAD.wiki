@@ -1,4 +1,4 @@
-Menu  
+**Menu**  
 - [Contributing](https://github.com/SJSU-AD/FusionAD/wiki/Contributing)
   - [C++](https://github.com/SJSU-AD/FusionAD/wiki/Style-Guide-CPP)
   - [Python](https://github.com/SJSU-AD/FusionAD/wiki/Style-Guide-Python)
