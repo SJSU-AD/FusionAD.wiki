@@ -11,3 +11,5 @@ Menu
   - [Test Procedures](https://github.com/SJSU-AD/FusionAD/wiki/Testing-Procedures)
   - [Velodyne Setup](https://github.com/SJSU-AD/FusionAD/wiki/Velodyne-Setup-Instructions)
   - [GPS Setup](https://github.com/SJSU-AD/FusionAD/wiki/GPS-Setup_Swiftnav-Piksi-Multi)
+- Control
+  - [High Level SIL](https://github.com/SJSU-AD/FusionAD/wiki/High-Level-Controller-Software-In-the-Loop-(SIL)-Testing)
