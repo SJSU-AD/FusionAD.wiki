@@ -1,7 +1,7 @@
 Menu  
 - [Contributing](https://github.com/SJSU-AD/FusionAD/wiki/Contributing)
   - [C++](https://github.com/SJSU-AD/FusionAD/wiki/Style-Guide-CPP)
-  - [https://github.com/SJSU-AD/FusionAD/wiki/Style-Guide-Python](https://github.com/SJSU-AD/FusionAD/wiki/Style-Guide-Python)
+  - [Python](https://github.com/SJSU-AD/FusionAD/wiki/Style-Guide-Python)
 - [Standards](https://github.com/SJSU-AD/FusionAD/wiki/FusionAD-Coordinate-Frames)
   - [Coordinate Frames](https://github.com/SJSU-AD/FusionAD/wiki/FusionAD-Coordinate-Frames)
   - [Networking Info](https://github.com/SJSU-AD/FusionAD/wiki/Networking-Info)
