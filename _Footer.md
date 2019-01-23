@@ -1,1 +1,0 @@
-**Remember:** Respectable FusionAD-ers always clean up after themselves and document their work!
