@@ -20,7 +20,7 @@ Output:
 * ```/planning/trajectory```
     * Message Type: ```nav_msgs/Path```
 
-## Control SIL Parameters
+## Control SIL Setting Parameters
 * Simulation Time Steps
 * Vehicle Wheelbase
 * Vehicle initial positions and heading
