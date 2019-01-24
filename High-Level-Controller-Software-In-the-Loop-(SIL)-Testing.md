@@ -26,8 +26,10 @@ Output:
 * Vehicle initial positions and heading
 
 ## How to run the C-SIL package
-1. Build FusionAD with ```catkin_make``` and source the executables by ```source devel/setup.bash``` (Both commands ran at the root directory of the FusionAD software stack)
-2. Run this command in your terminal window: ```roslaunch control_sil control_sil_test.launch```
+1. Build FusionAD with ```catkin_make``` and source the executables by ```source devel/setup.bash```  
+    **(Both commands ran at the root directory of the FusionAD software stack)**  
+2. Run this command in your terminal window:  
+    ```roslaunch control_sil control_sil_test.launch```  
 3. The Rviz visualizer should pop up and you shall see two major visual cues in your visualizer's space, a red arrow, and a long green line.
     * The red arrow's position and orientation represents the car's position and heading. The green line represents the path.  
     * See:  
