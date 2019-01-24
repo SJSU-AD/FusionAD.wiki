@@ -35,6 +35,14 @@ Output:
 * This SIL module involves a lot of number crunching in real-time, especially if the time step parameter is set to north of 1000 Hz. You might experience a slow down in the updating rate of the SIL node if you set the time step to be too small. I have experimentally tried to set the SIL system to run at 10000 Hz but due to limitation in computing power, the node only ran in between 1800 to 1900 Hz (unstable rate). **For optimal and stable result, please keep the time step at 0.001 seconds (1000 Hz).**
 * This SIL module is intended to validate high-level controller algorithm. It does not serve the purpose of tuning or reflecting perfectly accurate vehicle kinematics and dynamics. Please do not use this module for controller tuning purpose.
 
+## Software Changelog
+* Version 1.0
+    * Introduction of the C-SIL module. Features include:
+        * Discrete real-time Steering Model
+        * Discrete real-time vehicle kinematics model
+        * Hardcoded path publisher
+
+
 ## Maintainer
 [Menson Li](menson168@gmail.com)  
 FusionAD  
