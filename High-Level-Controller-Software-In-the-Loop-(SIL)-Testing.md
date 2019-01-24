@@ -1,5 +1,5 @@
 # Controls SIL
-The controls software in the loop (C-SIL) modules is designed for providing a testing environment for high-level control packages in real-time.
+The controls software in the loop (C-SIL) modules is designed for providing a testing environment for high-level control packages in real-time. Basically, the C-SIL provides a discrete real-time model of the steering and vehicle kinematics on the backend while taking inputs from the high-level controller. The state of the vehicle will update accordingly with the control input. Thus, providing a virtual SIL platform for integration testing of the high-level controller.
 
 ## Source Code
 The source directory of the C-SIL package is under ```FusionAD/src/utility/control_sil```.
@@ -23,4 +23,20 @@ Output:
 * Vehicle initial positions and heading
 
 ## How to run the C-SIL package
-```roslaunch control_sil control_sil_test.launch```
+1. ```roslaunch control_sil control_sil_test.launch```
+2. The Rviz visualizer should pop up and you shall see two major visual cues in your visualizer's space, a red arrow, and a long green line.
+    * The red arrow's position and orientation represents the car's position and heading. The green line represents the path.  
+    * See:  
+![](https://i.imgur.com/KR8k1FN.png)
+3. As usual, sending a true signal or message to the topic: ```/control/mode``` will initiate the controller to enter into autonomous mode and you shall see the vehicle (red arrow) move along the path, which shows the path tracker working.
+    * Sending a true signal or message: ```rostopic pub /control/mode std_msgs/Bool true```
+
+## Sidenote
+* This SIL module involves a lot of number crunching in real-time, especially if the time step parameter is set to north of 1000 Hz. You might experience a slow down in the updating rate of the SIL node if you set the time step to be too small. I have experimentally tried to set the SIL system to run at 10000 Hz but due to limitation in computing power, the node only ran in between 1800 to 1900 Hz (unstable rate). **For optimal and stable result, please keep the time step at 0.001 seconds (1000 Hz).**
+* This SIL module is intended to validate high-level controller algorithm. It does not serve the purpose of tuning or reflecting perfectly accurate vehicle kinematics and dynamics. Please do not use this module for controller tuning purpose.
+
+## Maintainer
+[Menson Li](menson168@gmail.com)  
+FusionAD  
+San Jose State University  
+Mechanical Engineering 2019  
