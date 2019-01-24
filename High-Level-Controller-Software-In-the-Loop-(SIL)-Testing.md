@@ -51,6 +51,8 @@ Output:
 
 ## Maintainer
 [Menson Li](menson168@gmail.com)  
+Project Lead  
+Planner and Controls Lead  
 FusionAD  
 San Jose State University  
 Mechanical Engineering 2019  
