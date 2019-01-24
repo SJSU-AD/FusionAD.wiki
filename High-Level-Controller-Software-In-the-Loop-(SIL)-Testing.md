@@ -7,6 +7,7 @@ The source directory of the C-SIL package is under ```FusionAD/src/utility/contr
 ## Control SIL functionality
 * Steering Servo Model (Simple Quadratic Lag)
 * Kinematic Bicycle Model
+* Path Publisher
 
 ## Control SIL Inputs and Outputs
 Input:
@@ -16,6 +17,8 @@ Input:
 Output:
 * ```/localization/state```
     * Message Type: ```interface::Chassis_state```
+* ```/planning/trajectory```
+    * Message Type: ```nav_msgs/Path```
 
 ## Control SIL Parameters
 * Simulation Time Steps
