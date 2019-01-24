@@ -1,4 +1,4 @@
-# Controls SIL
+# High-level Controls SIL
 The controls software in the loop (C-SIL) modules is designed for providing a testing environment for high-level control packages in real-time. Basically, the C-SIL contains a discrete real-time model of the steering and vehicle kinematics on the backend while taking inputs from the high-level controller. The state of the vehicle will update accordingly with the control input. Thus, providing a virtual SIL platform for integration testing of the high-level controller.
 
 ## Source Code
