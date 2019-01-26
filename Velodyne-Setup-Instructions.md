@@ -2,12 +2,14 @@
 [Kumar Robotics Driver](https://github.com/KumarRobotics/velodyne_puck)  
 [Velodyne ROS Tutorials](http://wiki.ros.org/velodyne/Tutorials/Getting%20Started%20with%20the%20Velodyne%20VLP16)  
 
+**NOTE:** VLP's IP Address is `192.169.0.201`, in accordance with the [Networking Info](https://github.com/SJSU-AD/FusionAD/wiki/Networking-Info)  
+
 ## Steps
 - Plug in the Ethernet cable from the Lidar to your laptop  
 - Configure network ([reference](https://velodynelidar.com/docs/manuals/63-9266%20REV%20A%20WEBSERVER%20USER%20GUIDE,HDL-32E%20&%20VLP-16.pdf)) 
   - Open "Edit Connections" under **WiFi networks** (top left corner of your screen)
   - Edit the Ethernet connection relevant to the Lidar, select "IPv4 Settings", and change the method to "Manual"  
-  - Set your static IP to 192.168.1.77 ("77" can be anything except 0, 255, or 201)  
+  - Set your static IP to 192.168.0.50
   - Set subnet mask to 255.255.255.0  
   - Set gateway to 0.0.0.0  
   - Save the settings  
