@@ -9,7 +9,7 @@ Make sure you install the Swiftnav console software on base station laptop. The 
 ## Steps
 - Set up the antenna tripod and connect the antenna cable to the GPS
 - Plug in the base station to the base station laptop, and the 12V power to the base station (There should be a small pigtail with the plug attached to one of the 12V batteries in the blue cart)
-- Run the console software  
+- Run the console software (run in root directory of downloaded files: [`./console`](https://support.swiftnav.com/customer/en/portal/articles/2756825-installing-swift-console))  
   - It should have a small prompt for which USB port to connect to the GPS (usually there's just one option), baud rate, and flow control  
 - Set the USB port, baud rate set to 115200, flow control = None, and click OK  
 - The main screen will pop up, and start showing the satellite signals
