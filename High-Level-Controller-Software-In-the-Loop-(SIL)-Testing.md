@@ -25,16 +25,17 @@ Output:
 * Vehicle Wheelbase
 * Vehicle initial positions and heading
 
-## How to run the C-SIL package
+## How to run the C-SIL package with high-level control
 1. Build FusionAD with ```catkin_make``` and source the executables by ```source devel/setup.bash```  
     **(Both commands ran at the root directory of the FusionAD software stack)**  
-2. Run this command in your terminal window:  
+2. Run ```roslaunch control pure_high_lvl_control.launch``` in one of your terminal window pane to launch the high-level control stack
+3. Run this command in another terminal window pane:  
     ```roslaunch control_sil control_sil_test.launch```  
-3. The Rviz visualizer should pop up and you shall see two major visual cues in your visualizer's space, a red arrow, and a long green line.
+4. The Rviz visualizer should pop up and you shall see two major visual cues in your visualizer's space, a red arrow, and a long green line.
     * The red arrow's position and orientation represents the car's position and heading. The green line represents the path.  
     * See:  
 ![](https://i.imgur.com/KR8k1FN.png)
-4. As usual, sending a true signal or message to the topic: ```/control/mode``` will initiate the controller to enter into autonomous mode and you shall see the vehicle (red arrow) move along the path, which shows the path tracker working.
+5. As usual, sending a true signal or message to the topic: ```/control/mode``` will initiate the controller to enter into autonomous mode and you shall see the vehicle (red arrow) move along the path, which shows the path tracker working.
     * Sending a true signal or message: ```rostopic pub /control/mode std_msgs/Bool true```
 
 ## Sidenote
