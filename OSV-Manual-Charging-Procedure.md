@@ -1,10 +1,12 @@
-# Safety is No Accident
+# **IMPORTANT:** If there signs of a Thermal Event such as Smoke, Sparks, Fire, Hot Cords: --> Disconnect Charger At The Wall Outlets and refer to When Done Charging below  
+
 ## Understand the system and how it works before connecting and powering up
 ## Manual charging must be monitored continuously with someone in the room who knows how to shut off the charger
+
 - To ensure safety of the CAN bus Steering Motor (EPAS) and Brake Actuator (Kar-Tech)
    - Disconnect both harness connectors at the EPAS (2 pin and 8 pin)
    - Disconnect the harness connector at the Kar-Tech unit (4 pin)
-- Position Charger so all cables and cords can easily reach there needed connections
+- Position Charger tower so all cables and cords can easily reach their needed connections
 - Connect the Charger tower's positive (red wire) and negative (black wire) alligator clips to the spade terminals on the positive and negative OSV Li-Ion battery terminals
    - Positive Terminal on the OSV battery is front and right most cell under the front passenger seat
      - Indicated with a B + near terminal
