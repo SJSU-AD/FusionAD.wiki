@@ -6,7 +6,7 @@
   - [Coordinate Frames](https://github.com/SJSU-AD/FusionAD/wiki/FusionAD-Coordinate-Frames)
   - [Networking Info](https://github.com/SJSU-AD/FusionAD/wiki/Networking-Info)
   - [OSV CAN](https://github.com/SJSU-AD/FusionAD/wiki/OSV-CAN-Bus-Topology-and-Message-Definition-%5BWIP%5D)
-  - [OSV Manual Charging Procedure](https://github.com/SJSU-AD/FusionAD/wiki/OSV-Manual-Charging-Procedure)
+  - [OSV Manual Charging](https://github.com/SJSU-AD/FusionAD/wiki/OSV-Manual-Charging-Procedure)
 - Setup Instructions
   - [RedCar Order of Ops](https://github.com/SJSU-AD/FusionAD/wiki/Red-Car-Order-of-Operations)
   - [Test Procedures](https://github.com/SJSU-AD/FusionAD/wiki/Testing-Procedures)
