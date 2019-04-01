@@ -1,6 +1,25 @@
 # OSV Controller Area Network (CAN)
 This page is intended to document the topology of the CAN bus and list all message definition for development purposes. Currently under work in progress by Joey Zhu and Menson Li.
 
+## Installation
+Run the following command
+```
+sudo apt-get install can-utils
+```
+
+[Extra instructions found here (should not be necessary)](https://gribot.org/installing-socketcan/)  
+
+To test installation success, first plug in USB2CAN Converter.
+- Run this command to turn on CAN connection. The status light on the USB2CAN Converter should turn green.
+```
+sudo ip link set can0 up type can bitrate 250000
+```
+
+- Run this command to turn off CAN connection. The status light on the USB2CAN Converter should turn red
+```
+sudo ip link set can0 down
+```
+
 ## Topology
 Insert the bus topology diagram here.
 
