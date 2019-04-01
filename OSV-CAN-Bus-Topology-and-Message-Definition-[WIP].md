@@ -20,6 +20,11 @@ sudo ip link set can0 up type can bitrate 250000
 sudo ip link set can0 down
 ```
 
+Install the [Python CAN library](https://python-can.readthedocs.io/en/2.1.0/installation.html) with this command:
+```
+pip install python-can
+```
+
 ## Topology
 Insert the bus topology diagram here.
 
