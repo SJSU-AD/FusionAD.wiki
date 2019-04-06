@@ -1,3 +1,9 @@
+## TLDR
+- To just run YOLO in a single command:
+```
+roslaunch darknet_ros just_go.launch
+```
+
 ## Camera Settings
 - Change `usb_cam`'s launch file to remap the published topic to `/camera/rgb/image_raw` by adding this line to the `usb_cam` node's list of args
 ```
