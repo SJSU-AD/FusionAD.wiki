@@ -6,7 +6,7 @@ roslaunch darknet_ros just_go.launch
 
 ## Camera Settings
 - Change `usb_cam`'s launch file to remap the published topic to `/camera/rgb/image_raw` by adding this line to the `usb_cam` node's list of args
-```
+```xml
 <remap from="/usb_cam/image_raw" to="/camera/rgb/image_raw" />
 ```
 - Optionally comment out the `image_view` node in the launch file to suppress the image visualizer
