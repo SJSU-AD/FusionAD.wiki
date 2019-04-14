@@ -16,3 +16,4 @@
   - [High Level SIL](https://github.com/SJSU-AD/FusionAD/wiki/High-Level-Controller-Software-In-the-Loop-(SIL)-Testing)
 - Perception
   - [YOLO Notes](https://github.com/SJSU-AD/FusionAD/wiki/YOLO-Notes)
+  - [RPi Setup/Debug](https://github.com/SJSU-AD/FusionAD/wiki/Raspberry-Pi-Setup-and-Debug)
