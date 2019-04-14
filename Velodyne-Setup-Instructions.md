@@ -13,6 +13,16 @@
   - Set subnet mask to 255.255.255.0  
   - Set gateway to 0.0.0.0  
   - Save the settings  
+
+## Default ROS VLP-16 Drivers Option
+- Standard for FusionAD as of 4/14/19
+- Run the following command to validate the driver's functionality
+```
+roslaunch velodyne_pointcloud VLP16_points.launch
+```
+- This launch file should be automatically launched by the master launch file.
+
+## Kumar Robotics Option
 - Run catkin_make command from Kumar at the root of FusionAD and source your new environment:  
 ```bash
 catkin_make --pkg velodyne_puck_driver velodyne_puck_decoder --cmake-args -DCMAKE_BUILD_TYPE=Release
@@ -25,9 +35,9 @@ source devel/setup.bash
 ```bash
 roslaunch velodyne_puck_decoder velodyne_puck_decoder_nodelet.launch
 ``` 
-- Change Fixed Frame in Rviz from map to /velodyne (top left corner) to view point cloud  
+- Change Fixed Frame in Rviz from `/map` to `/velodyne` (top left corner) to view point cloud  
 
-## Segmentation
+## Segmentation (OLD)
 Run localization launch file:  
 ```bash
 roslaunch localization localization.launch
