@@ -66,6 +66,3 @@ Where ROS_IP is set to the IP address of the current device, and ROS_MASTER_URI 
 
 # How to Change Hostname
 How to change a device's name, as seen on a network. This is useful when there are multiple devices of the same type on the same network
-
-# Raspberry Pi Camera Troubleshooting
-https://www.raspberrypi.org/documentation/configuration/camera.md
