@@ -59,8 +59,8 @@ https://linux.m2osw.com/setup-static-network-jetson-tx2
 ## Set Address Pointer in ROS
 Add the following lines to the `~/.bashrc` file:  
 ```bash
-export ROS_IP=10.1.1.50
-export ROS_MASTER_URI=http://10.1.1.50:11311
+export ROS_IP=192.168.0.50
+export ROS_MASTER_URI=http://192.168.0.50:11311
 ```
 Where ROS_IP is set to the IP address of the current device, and ROS_MASTER_URI is set to the IP address of the selected ROS Master device (your laptop or master compute).
 
